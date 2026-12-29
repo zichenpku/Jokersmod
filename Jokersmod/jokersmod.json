@@ -1,0 +1,9 @@
+{
+  "id": "jokersmod",
+  "name": "Jokersmod",
+  "author": ["WhiteSatan"],
+  "description": "8 jokers: AntCircle (圆圈正义) + the Seven Deadly Sins (七宗罪).",
+  "prefix": "jm",
+  "main_file": "jokersmod.lua",
+  "version": "1.0.0"
+}
